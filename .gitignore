@@ -1,0 +1,30 @@
+# ---- 包管理器缓存 ----
+.npm-cache/
+.pnpm-store/
+node_modules/
+
+# ---- 压缩包 / 安装包 ----
+*.tgz
+*.tar.gz
+*.zip
+
+# ---- Java 构建产物 ----
+target/
+*.class
+
+# ---- IDE / 编辑器 ----
+.idea/
+*.iml
+.vs/
+
+# ---- 工具目录 ----
+.workbuddy/
+
+# ---- 日志与系统文件 ----
+*.log
+logs/
+Thumbs.db
+.DS_Store
+
+# ---- 本地环境配置(如含真实密码请取消注释) ----
+# ruoyi-vue-pro/yudao-server/src/main/resources/application-local.yaml
